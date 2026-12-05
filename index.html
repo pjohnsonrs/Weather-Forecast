@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeatherNow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="weather-container">
+    <h1>WeatherNow</h1>
+    <p>Check the weather anywhere in the world.</p>
+
+    <div class="search">
+      <input
+        type="text"
+        id="city"
+        placeholder="Enter city name"
+      >
+      <button id="search-btn">Search</button>
+    </div>
+
+    <p id="message"></p>
+
+    <section id="weather" class="weather-card" hidden>
+      <h2 id="city-name"></h2>
+      <div id="weather-icon">🌤️</div>
+      <h1 id="temperature"></h1>
+      <p id="description"></p>
+
+      <div class="details">
+        <div>
+          <h3>Humidity</h3>
+          <p id="humidity"></p>
+        </div>
+
+        <div>
+          <h3>Wind Speed</h3>
+          <p id="wind"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="forecast" hidden>
+      <h2>5-Day Forecast</h2>
+      <div id="forecast-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
